@@ -2,50 +2,49 @@
 titulo: No, I'm not a Human (closed beta)
 tag: Port · Unity · PS Vita
 status: Closed beta
-resumo: Closed beta v0.21-beta brings in-game Key activation, Vita button icons and updates to visitor encounters. Keep your v0.20 data.
+resumo: The v0.23-beta update adjusts the home invasion scene and ending video. If you have the v0.20 or v0.21 data, download only the VPK.
 chamada: Who is knocking at your door at night? No, I’m not a Human is in development
   for PS Vita.
 ficha:
   Platform: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Version: v0.21-beta
+  Version: v0.23-beta
   Title ID: NHVT00001
   Development: Wolff's Room
   Status: Closed beta · Key and Wi-Fi required
 links:
-  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.21-beta/NoNotHuman-Vita-Beta.vpk
+  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.23-beta/NoNotHuman-Vita-Beta.vpk
   Download data: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   Project GitHub: https://github.com/WolffsRoom/NotHumanVita
   Original game (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-Hey everyone, Wolff here! **No, I'm not a Human v0.21-beta** is ready for testing on PS Vita.
+Hey everyone, Wolff here! **No, I'm not a Human v0.23-beta** is ready for testing on PS Vita.
 
 **Closed beta.** Anyone can download the files. Only authorized testers with a valid Wolff's Store Key and Wi-Fi can play.
 
-## Updating from v0.20
+## Updating from v0.20 or v0.21
 
-**Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. The data archive is unchanged, so you can skip the 558 MB download. Leave **200 MiB free** for the update. On the first launch, keep the game open while it rebuilds and verifies six files. Later launches reuse the verified data.
+**Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. You can skip the unchanged 558 MB data archive. I recommend **1.5 GiB free** for installation and temporary files. On first launch, keep the game open until it finishes checking the data.
 
-## What's new in v0.21-beta
+## What's new in v0.23-beta
 
-- **Access and updates.** Enter your Key directly in the game. Type all 12 letters and digits and the game adds the hyphens. It saves your access and checks it online each time you launch. When a newer build is available, the game points you to Wolff's Store.
-- **Vita controls.** The sign-in and update screens now show the same button icons as the game. Press Cross to continue, Circle to exit or Triangle to retry sign-in. You can also tap the buttons.
-- **Visitors and windows.** I adjusted the peephole shape when the doorstep is empty, the height of several visitors and the view of the neighbor's house. I also added a fallback for missing guest sprites in rooms.
-- **Animations and performance.** I adjusted the scale and placement of the beer and kombucha animations, reduced rendering work during conversations and changed how the game loads the kombucha prompt to help with long pauses.
+- **Home invasion.** I corrected the camera coordinates and the movement of the door and the Visitor in the ending where you're home alone. The screen should fade to black only at the end of the animation.
+- **Ending video.** I changed how the Vita selects the audio and video tracks. If the MP4 fails to start, the backup video now plays at 512 × 256 and 18 FPS.
+- **Performance and diagnostics.** The game checks the interface less often during this scene and groups log writes. The log now records camera positions and video playback errors.
 
 ## First installation
 
 In **Wolff's Store v1.3.33 or newer**, open this post and select **Install / Update game**. Keep the Store open until installation finishes. It prepares the game data before installing the VPK.
 
-For a manual installation, extract `NotHuman_Data.zip` into `ux0:data` so that `ux0:data/NotHuman/Media` exists. Then install `No, I'm not a Human.vpk` (34.7 MiB). The extracted data takes about 1.42 GB. Allow extra space for the archive and installation.
+For a manual installation, extract `NotHuman_Data.zip` into `ux0:data` so that `ux0:data/NotHuman/Media` exists. Then install `No, I'm not a Human.vpk`. The extracted data takes about 1.42 GB. Allow extra space for the archive and installation.
 
 [Get the latest Wolff's Store release](https://github.com/WolffsRoom/WolffsStore/releases/latest).
 
 ## Testing on PS Vita
 
-Please let me know if the game still freezes near the kombucha or if a visitor disappears the next day. Include the day and room. Before reopening the game, copy `ux0:data/NotHuman/bootstrap.log` and `ux0:data/NHVT00001/player-diagnostic.log`. Keep your Key and `beta-credential` private.
+If the screen stays black during the invasion or the video shows artifacts, please mention when the image failed and whether you could still hear the audio. Before reopening the game, copy `ux0:data/NotHuman/bootstrap.log` and `ux0:data/NHVT00001/player-diagnostic.log`. Keep your Key and `beta-credential` private.
 
 ## About the port
 
