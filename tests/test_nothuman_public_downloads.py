@@ -7,7 +7,7 @@ import build
 
 BASE='https://downloads.wolffsroom.store/v1/download/nothuman/0.20/'
 
-VPK='https://downloads.wolffsroom.store/v1/download/nothuman/0.23-beta/NoNotHuman-Vita-Beta.vpk'
+VPK='https://downloads.wolffsroom.store/v1/download/nothuman/0.27-beta/NoNotHuman-Vita-Beta.vpk'
 
 class Links(HTMLParser):
     def __init__(self):super().__init__();self.anchors=[];self.buttons=[]
