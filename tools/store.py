@@ -254,7 +254,7 @@ def upstream_release_data(url):
             'prerelease': bool(latest.get('prerelease')), 'downloads_total': total}
 
 
-RE4_LEGACY_RELEASE = '/repos/WolffsRoom/WolffsRoomSite/releases/tags/resident-evil-4-livearea-v1.0.2'
+RE4_LEGACY_RELEASE = '/repos/WolffsRoom/WolffsRoom.github.io/releases/tags/resident-evil-4-livearea-v1.0.2'
 RE4_LEGACY_ASSET = 'ResidentEvil4-v1.0.2-LiveAreaWolff.vpk'
 RE4_R2_STATS = 'https://downloads.wolffsroom.store/v1/stats/re4-vpk'
 
@@ -369,6 +369,25 @@ def _save(img, pixel, folder, base, out_dir):
 
 
 # ------------------------------------------------------------------ export
+
+def write_legacy_bridge(out_dir):
+    """Keep released Vita clients working after the Pages repository rename.
+
+    Old binaries request JSON and artwork under /WolffsRoomSite/. These must be
+    real files, not HTML/JavaScript redirects. Keep the current catalog bytes
+    and hash-named artwork so the normal GitHub update check can run.
+    """
+    import shutil
+    from pathlib import Path
+    root = Path(out_dir).resolve()
+    legacy = root / 'WolffsRoomSite'
+    if legacy.is_symlink():
+        raise ValueError('Legacy bridge directory must not be a symlink')
+    legacy.mkdir(exist_ok=True)
+    for name in ('store.json', 'store-v1.json', 'store-v115.json', 'store-v134.json'):
+        shutil.copyfile(root / name, legacy / name)
+    shutil.copytree(root / 'store', legacy / 'store', dirs_exist_ok=True)
+
 
 def write_modern_catalog(catalog, out_dir):
     """WebP only for clients with a decoder; never change legacy catalogs.
@@ -616,6 +635,7 @@ def write_store(posts, order, feat, groups, out_dir):
     with open(os.path.join(out_dir, 'store-v115.json'), 'w', encoding='utf-8') as f:
         json.dump(v115, f, ensure_ascii=False, separators=(',', ':'))
     write_modern_catalog(v115, out_dir)
+    write_legacy_bridge(out_dir)
 
     nd = sum(len(i['downloads']) for i in items)
     v1_nd = sum(len(i['downloads']) for i in v1['posts'])
