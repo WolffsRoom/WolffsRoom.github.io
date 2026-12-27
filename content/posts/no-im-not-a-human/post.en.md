@@ -2,39 +2,38 @@
 titulo: No, I'm not a Human (closed beta)
 tag: Port · Unity · PS Vita
 status: Closed beta
-resumo: v0.27-beta adds optional rear touch controls, larger window dialogue and changes to 3D scenes and ending videos. If you have the v0.20 data, you only need the VPK.
+resumo: v0.28-beta changes how the Vita loads the house and dialogue. Already have the v0.20 data? Update only the VPK.
 chamada: Who is knocking at your door at night? No, I’m not a Human is in development
   for PS Vita.
 ficha:
   Platform: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Version: v0.27-beta
+  Version: v0.28-beta
   Title ID: NHVT00001
   Development: Wolff's Room
   Status: Closed beta · Key and Wi-Fi required
 links:
-  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.27-beta/NoNotHuman-Vita-Beta.vpk
+  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.28-beta/NoNotHuman-Vita-Beta.vpk
   Download data: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   Project GitHub: https://github.com/WolffsRoom/NotHumanVita
   Original game (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-Hey everyone, Wolff here! **No, I'm not a Human v0.27-beta** is ready for testing on PS Vita.
+Hey everyone, Wolff here! **No, I'm not a Human v0.28-beta** is ready for testing on PS Vita.
 
 **Closed beta.** Anyone can download the files. Only authorized testers with a valid Wolff's Store Key and Wi-Fi can play.
 
-## Updating from v0.20 through v0.26
+## Updating from v0.20 through v0.27
 
-**Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. You can skip the unchanged 558 MB data archive. I recommend **1.5 GiB free** for installation and temporary files. On first launch, keep the game open until it finishes checking the data.
+**Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. You can skip the unchanged 558 MB data archive. I recommend **1.5 GiB free** for installation and temporary files. The first launch rebuilds some game files and can take several minutes. Keep the game open until it finishes. Later launches reuse the updated files.
 
-## What's new in v0.27-beta
+## What's new in v0.28-beta
 
-- **Optional rear touchpad.** Turn on Rear touchpad in Settings. Touch the back of the Vita to show the cursor, slide your finger to aim, then lift to click at the last position shown.
-- **Independent touch controls.** Touch settings replace resolution and fullscreen. The touchscreen starts on and the rear touchpad starts off. The game saves your choices. Turn both off to play with buttons and sticks alone.
-- **Window dialogue.** The box and text are 30% larger for easier reading on the Vita screen.
-- **3D scenes.** I reduced repeated stick reads and interaction checks while the camera is still, and spread interface checks across frames.
-- **Endings.** I re-encoded all 11 ending videos and adjusted the visible area to reduce artifacts around the edges.
+- **House and daylight.** I now prepare the window light rays and the list of objects in each room when I build the game. That gives the Vita less work when the house loads.
+- **Dialogue.** The game now looks up lines in a prebuilt index and loads individual entries as needed. This covers 18 languages.
+- **Animation.** This beta tests GPU skinning. Please let me know if a character moves or bends in an unexpected way.
+- **Performance logs.** New measurements help me investigate stutters during dialogue and object interactions.
 
 ## First installation
 
@@ -46,7 +45,7 @@ For a manual installation, extract `NotHuman_Data.zip` into `ux0:data` so that `
 
 ## Testing on PS Vita
 
-If a click misses the target, tell me which object and room you were in. If you see video artifacts, please include the ending and the time they appear. Before reopening the game, copy `ux0:data/NotHuman/bootstrap.log` and `ux0:data/NHVT00001/player-diagnostic.log`. Keep your Key and `beta-credential` private.
+If the game stalls, tell me which room you were in and what you were doing just before it happened. For animation issues, include the character and scene. Before reopening the game, copy `ux0:data/NotHuman/bootstrap.log` and `ux0:data/NHVT00001/player-diagnostic.log`. Keep your Key and `beta-credential` private.
 
 ## About the port
 

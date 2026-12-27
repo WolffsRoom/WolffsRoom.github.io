@@ -5,7 +5,7 @@ grupo: Em andamento
 data: 2026-12-14 00:09
 tag: Port · Unity · PS Vita
 status: Beta fechada
-resumo: A v0.27-beta traz toque traseiro opcional, diálogos maiores nas janelas e melhorias nas cenas 3D e nos vídeos finais. Quem já tem os dados da v0.20 só precisa do VPK.
+resumo: A v0.28-beta muda o carregamento da casa e das falas no Vita. Quem já tem os dados da v0.20 só precisa atualizar o VPK.
 chamada: Quem bate à sua porta durante a noite? No, I’m not a Human está em desenvolvimento
   para PS Vita.
 notificacao_titleid: NHVT00001
@@ -23,33 +23,32 @@ destaque_home: false
 ficha:
   Plataforma: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Versão: v0.27-beta
+  Versão: v0.28-beta
   Title ID: NHVT00001
   Desenvolvimento: Wolff's Room
   Status: Beta fechada · Key e Wi-Fi obrigatórios
 links:
-  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.27-beta/NoNotHuman-Vita-Beta.vpk
+  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.28-beta/NoNotHuman-Vita-Beta.vpk
   Baixar dados: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   GitHub do projeto: https://github.com/WolffsRoom/NotHumanVita
   Jogo original (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-E aí, pessoal! Wolff aqui! A **v0.27-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
+E aí, pessoal! Wolff aqui! A **v0.28-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
 
 **Beta fechada.** Qualquer pessoa pode baixar os arquivos. Para jogar, é preciso ser um testador autorizado, ter uma Key válida da Wolff's Store e estar conectado ao Wi-Fi.
 
-## Atualização da v0.20 até v0.26
+## Atualização da v0.20 até v0.27
 
-**Escolha apenas Baixar VPK.** Mantenha a pasta `ux0:data/NotHuman` e seus saves. O pacote de dados de 558 MB continua o mesmo. Recomendo **1,5 GiB livres** para a instalação e os arquivos temporários. Na primeira abertura, deixe o jogo concluir a verificação dos dados.
+**Escolha apenas Baixar VPK.** Mantenha a pasta `ux0:data/NotHuman` e seus saves. O pacote de dados de 558 MB continua o mesmo. Recomendo **1,5 GiB livres** para a instalação e os arquivos temporários. Na primeira abertura, o jogo reconstrói alguns arquivos. Isso pode levar alguns minutos. Mantenha o jogo aberto até terminar. Nas próximas vezes, ele reutiliza os arquivos atualizados.
 
-## Novidades da v0.27-beta
+## Novidades da v0.28-beta
 
-- **Touchpad traseiro opcional.** Ative o toque traseiro em Ajustes. Encoste o dedo para mostrar o cursor, deslize até o alvo e solte para clicar no último ponto exibido.
-- **Controles independentes.** As opções de toque substituem resolução e tela cheia. Por padrão, a tela tátil vem ligada e o painel traseiro vem desligado. O jogo salva suas escolhas. Para jogar só com os botões e analógicos, desligue os dois.
-- **Diálogos nas janelas.** A caixa e o texto estão 30% maiores para facilitar a leitura na tela do Vita.
-- **Cenários 3D.** Reduzi leituras repetidas dos analógicos e verificações de interação com a câmera parada. Também distribuí o processamento da interface entre os quadros.
-- **Finais.** Recodifiquei os 11 vídeos finais e ajustei a área exibida para reduzir os artefatos nas bordas.
+- **Casa e iluminação.** Passei a preparar os raios de sol das janelas e a lista de objetos dos cômodos na compilação. Assim o Vita tem menos trabalho ao carregar a casa.
+- **Diálogos.** O jogo consulta um índice pronto e carrega cada fala conforme precisa dela. A mudança cobre 18 idiomas.
+- **Animações.** Nesta beta, estou testando o uso da GPU para animar os modelos 3D. Se algum personagem se deformar ou se mover de um jeito estranho, me avise.
+- **Desempenho.** Incluí novas medições para investigar engasgos nas conversas e ao interagir com objetos.
 
 ## Primeira instalação
 
@@ -61,7 +60,7 @@ Para instalar manualmente, extraia `NotHuman_Data.zip` em `ux0:data` e confira s
 
 ## Testes no PS Vita
 
-Se o cursor clicar fora do alvo, me conte qual objeto você tentou usar e em qual cômodo. Se aparecerem artefatos, indique o final e o momento do vídeo. Antes de abrir o jogo de novo, copie `ux0:data/NotHuman/bootstrap.log` e `ux0:data/NHVT00001/player-diagnostic.log`. Nunca envie a Key ou o arquivo `beta-credential`.
+Se o jogo travar, me conte em qual cômodo você estava e o que fez logo antes. Se notar um problema de animação, indique o personagem e a cena. Antes de abrir o jogo de novo, copie `ux0:data/NotHuman/bootstrap.log` e `ux0:data/NHVT00001/player-diagnostic.log`. Nunca envie a Key ou o arquivo `beta-credential`.
 
 ## Sobre o port
 
