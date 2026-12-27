@@ -2,33 +2,37 @@
 titulo: No, I'm not a Human (closed beta)
 tag: Port · Unity · PS Vita
 status: Closed beta
-resumo: The v0.23-beta update adjusts the home invasion scene and ending video. If you have the v0.20 or v0.21 data, download only the VPK.
+resumo: Test VPK updated to v0.26-beta. Existing data remains compatible; returning testers only need the VPK. Playing remains restricted to the closed beta.
 chamada: Who is knocking at your door at night? No, I’m not a Human is in development
   for PS Vita.
 ficha:
   Platform: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Version: v0.23-beta
+  Version: v0.26-beta
   Title ID: NHVT00001
   Development: Wolff's Room
   Status: Closed beta · Key and Wi-Fi required
 links:
-  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.23-beta/NoNotHuman-Vita-Beta.vpk
+  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.26-beta/NoNotHuman-Vita-Beta.vpk
   Download data: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   Project GitHub: https://github.com/WolffsRoom/NotHumanVita
   Original game (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-Hey everyone, Wolff here! **No, I'm not a Human v0.23-beta** is ready for testing on PS Vita.
+Hey everyone, Wolff here! **No, I'm not a Human v0.26-beta** is ready for testing on PS Vita.
 
 **Closed beta.** Anyone can download the files. Only authorized testers with a valid Wolff's Store Key and Wi-Fi can play.
 
-## Updating from v0.20 or v0.21
+## Updating from v0.20 through v0.25
 
 **Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. You can skip the unchanged 558 MB data archive. I recommend **1.5 GiB free** for installation and temporary files. On first launch, keep the game open until it finishes checking the data.
 
-## What's new in v0.23-beta
+## Test build v0.26-beta
+
+This is the latest VPK validated for distribution to testers. Package and data compatibility checks passed; Vita stability testing continues. Existing testers do not need to download the data again.
+
+## Improvements included since v0.23-beta
 
 - **Home invasion.** I corrected the camera coordinates and the movement of the door and the Visitor in the ending where you're home alone. The screen should fade to black only at the end of the animation.
 - **Ending video.** I changed how the Vita selects the audio and video tracks. If the MP4 fails to start, the backup video now plays at 512 × 256 and 18 FPS.

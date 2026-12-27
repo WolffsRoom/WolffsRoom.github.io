@@ -1,7 +1,7 @@
 """Exporta o catálogo para o app Wolff's Store (PS Vita): _site/store.json e imagens em _site/store/.
 
 Chamado por tools/build.py. Os textos saem só com caracteres Latin-1 (a fonte do app é Latin-1),
-capas em 512x288 e capturas em 480x270 (PNG se pixelado, JPG nos outros), com o hash no nome
+capas em 512x288, miniaturas em 480x270 e capturas HD em PNG até 960x544, com o hash no nome
 do arquivo para o app saber quando baixar de novo.
 
 Downloads de cada post (campo `downloads:` no post.md) são resolvidos aqui:
@@ -25,6 +25,7 @@ APP_TAG_PREFIX = 'v'
 APP_ASSET = 'WolffsStore.vpk'
 COVER = (512, 288)
 SHOT = (480, 270)
+SHOT_HD = (960, 544)
 SITE_URL = 'https://wolffsroom.store/'
 DEFAULT_ASSET = {'vpk': '*.vpk', 'traducao': '*.zip', 'plugin': '*.*', 'arquivo': '*.*', 'dados': '*.zip', 'app_arquivos': '*.rar'}
 DEFAULT_NAME = {'vpk': 'download.vpk', 'traducao': 'traducao.zip', 'plugin': 'plugin.suprx', 'arquivo': 'download.bin', 'dados': 'dados.zip', 'app_arquivos': 'app-patch.rar'}
@@ -335,6 +336,20 @@ def _fit(img, size, style, pixel):
     return bg
 
 
+def _save_full_shot(img, pixel, folder, base, out_dir):
+    # Keep source aspect and pixels; only reduce images larger than Vita's screen.
+    img = img.convert('RGBA')
+    img.thumbnail(SHOT_HD, Image.Resampling.NEAREST if pixel else Image.Resampling.LANCZOS)
+    buf = io.BytesIO()
+    img.save(buf, 'PNG', optimize=True)
+    data = buf.getvalue()
+    name = f'{base}-full-{hashlib.sha1(data).hexdigest()[:8]}.png'
+    os.makedirs(os.path.join(out_dir, folder), exist_ok=True)
+    with open(os.path.join(out_dir, folder, name), 'wb') as f:
+        f.write(data)
+    return f'{folder}/{name}'
+
+
 def _save(img, pixel, folder, base, out_dir):
     buf = io.BytesIO()
     if pixel:
@@ -421,7 +436,7 @@ def write_store(posts, order, feat, groups, out_dir):
             'atualizado_em': p['updated'].isoformat() if p.get('updated') else '',
             'destaque': slug == feat, 'pixel': p['pixel'],
             'progresso': p['progress'] if p['progress'] is not None else -1,
-            'pt': _texts(p), 'en': _texts(en), 'capturas': [],
+            'pt': _texts(p), 'en': _texts(en), 'capturas': [], 'capturas_hd': [],
             'video': f'https://youtu.be/{p["video"]}' if p['video'] else '',
             'video_arquivo': drive_direct(p['video_file']) if str(p.get('video_file') or '').startswith('http')
                              else (SITE_URL + p['video_file'] if p.get('video_file') else ''),
@@ -461,6 +476,7 @@ def write_store(posts, order, feat, groups, out_dir):
         for i, s in enumerate(p['shots']):
             img = Image.open(os.path.join(p['folder'], os.path.basename(s)))
             it['capturas'].append(_save(_fit(img, SHOT, 'conter', p['pixel']), p['pixel'], f'{store_dir}/{slug}', f'cap{i}', out_dir))
+            it['capturas_hd'].append(_save_full_shot(img, p['pixel'], f'{store_dir}/{slug}', f'cap{i}', out_dir))
         for d in p.get('downloads') or []:
             # Legacy clients (v0.99.x) use store.json and must never receive
             # ZIP-with-VPK, AES rePatch or RAR installs meant for v1.0.

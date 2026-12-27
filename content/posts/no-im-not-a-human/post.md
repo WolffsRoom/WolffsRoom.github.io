@@ -5,7 +5,7 @@ grupo: Em andamento
 data: 2026-12-14 00:09
 tag: Port · Unity · PS Vita
 status: Beta fechada
-resumo: A v0.23-beta ajusta a invasão do Visitante e a reprodução do vídeo final. Quem já tem os dados da v0.20 ou v0.21 precisa baixar só o VPK.
+resumo: VPK de testes atualizado para v0.26-beta. Os dados continuam compatíveis; quem já os instalou precisa baixar apenas o VPK. Acesso ao jogo restrito ao beta fechado.
 chamada: Quem bate à sua porta durante a noite? No, I’m not a Human está em desenvolvimento
   para PS Vita.
 notificacao_titleid: NHVT00001
@@ -23,27 +23,31 @@ destaque_home: false
 ficha:
   Plataforma: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Versão: v0.23-beta
+  Versão: v0.26-beta
   Title ID: NHVT00001
   Desenvolvimento: Wolff's Room
   Status: Beta fechada · Key e Wi-Fi obrigatórios
 links:
-  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.23-beta/NoNotHuman-Vita-Beta.vpk
+  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.26-beta/NoNotHuman-Vita-Beta.vpk
   Baixar dados: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   GitHub do projeto: https://github.com/WolffsRoom/NotHumanVita
   Jogo original (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-E aí, pessoal! Wolff aqui! A **v0.23-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
+E aí, pessoal! Wolff aqui! A **v0.26-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
 
 **Beta fechada.** Qualquer pessoa pode baixar os arquivos. Para jogar, é preciso ser um testador autorizado, ter uma Key válida da Wolff's Store e estar conectado ao Wi-Fi.
 
-## Atualização da v0.20 ou v0.21
+## Atualização da v0.20 até v0.25
 
 **Escolha apenas Baixar VPK.** Mantenha a pasta `ux0:data/NotHuman` e seus saves. O pacote de dados de 558 MB continua o mesmo. Recomendo **1,5 GiB livres** para a instalação e os arquivos temporários. Na primeira abertura, deixe o jogo concluir a verificação dos dados.
 
-## Novidades da v0.23-beta
+## Compilação de testes v0.26-beta
+
+Este é o VPK mais recente validado para distribuição aos testadores. As verificações do pacote e da compatibilidade dos dados passaram; os testes de estabilidade no Vita continuam. Não é necessário baixar os dados novamente.
+
+## Melhorias incluídas desde a v0.23-beta
 
 - **Invasão do Visitante.** Corrigi as coordenadas da câmera e o movimento da porta e do Visitante no final em que você está sozinho. O escurecimento deve acontecer só no fim da animação.
 - **Vídeo final.** Ajustei a seleção das faixas de áudio e vídeo no Vita. Se o MP4 não iniciar, a versão de reserva agora roda em 512 × 256 a 18 FPS.
