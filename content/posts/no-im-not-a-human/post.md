@@ -48,6 +48,7 @@ E aí, pessoal! Wolff aqui! A **v0.33-beta de No, I'm not a Human** já está di
 - **Respostas nos diálogos.** Aumentei os botões e o espaço para a quebra de linha. O texto se ajusta quando há várias respostas na tela.
 - **Visitantes na porta.** Cada personagem mantém a escala ao mudar de expressão. Suavizei a distorção perto da borda inferior para evitar o corte na base do corpo.
 - **Batidas na porta.** Cada visitante bate ao chegar, mesmo se você tiver atendido o anterior rapidamente. As repetições mantêm os intervalos originais.
+- **Memória em partidas longas.** As animações das mãos agora carregam quando você usa um objeto. A mudança libera memória para os diálogos na porta. Se chegar à noite 17, conte se conseguiu conversar com o Profeta.
 - **Animações das mãos.** Reorganizei os quadros para preservar mais detalhes ao tirar foto, se limpar, segurar o gato e entregar o bilhete. Ajustei também o tamanho e a posição das bebidas e da arma.
 
 Esta versão inclui os ícones e as descrições dos troféus da v0.32. Se alguma resposta aparecer cortada ou um visitante ainda parecer flutuar, me diga em qual conversa isso aconteceu.

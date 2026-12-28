@@ -33,6 +33,7 @@ Hey everyone, Wolff here! **No, I'm not a Human v0.33-beta** is ready for testin
 - **Dialogue choices.** Larger buttons give longer replies more room to wrap. The text adjusts to fit when several choices appear at once.
 - **Visitors at the door.** Portraits keep their scale as expressions change. The lens effect fades near the bottom so it no longer cuts through the visitor's body.
 - **Door knocks.** Each new visitor now knocks on arrival, even if you answered the previous visitor quickly. Repeat knocks keep their original timing.
+- **Memory during long runs.** Hand animations now load when you use an item, leaving more memory for conversations at the door. If you reach night 17, let me know whether you can speak with the Prophet.
 - **Hand animations.** I repacked the frames to keep more detail when you take a picture, wash up, hold the cat or hand over a note. The camera, drinks and shotgun now follow their original frame positions more closely.
 
 The updated trophy art and descriptions from v0.32 are included. When testing, please report any cut-off replies or visitors that still seem to float above the bottom of the screen.
