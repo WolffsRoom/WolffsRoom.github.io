@@ -2,39 +2,41 @@
 titulo: No, I'm not a Human (closed beta)
 tag: Port · Unity · PS Vita
 status: Closed beta
-resumo: v0.30-beta adds experimental Vita trophies and a 26-page artbook. If you already have the v0.20 data, update only the VPK.
+resumo: v0.31-beta reduces memory use during long sessions and adjusts the peephole and captions. If you have the v0.20 data, update only the VPK.
 chamada: Who is knocking at your door at night? No, I’m not a Human is in development
   for PS Vita.
 ficha:
   Platform: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Version: v0.30-beta
+  Version: v0.31-beta
   Title ID: NHVT00001
   Development: Wolff's Room
   Status: Closed beta · Key and Wi-Fi required
 links:
-  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.30-beta/NoNotHuman-Vita-Beta.vpk
+  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.31-beta/NoNotHuman-Vita-Beta.vpk
   Download data: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   Project GitHub: https://github.com/WolffsRoom/NotHumanVita
   Original game (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-Hey everyone, Wolff here! **No, I'm not a Human v0.30-beta** is ready for testing on PS Vita.
+Hey everyone, Wolff here! **No, I'm not a Human v0.31-beta** is ready for testing on PS Vita.
 
 **Closed beta.** Anyone can download the files. Only authorized testers with a valid Wolff's Store Key and Wi-Fi can play.
 
-## Updating from v0.20 through v0.29
+## Updating from v0.20 through v0.30
 
 **Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. You can skip the unchanged 558 MB data archive. I recommend **1.5 GiB free** for installation and temporary files. The first launch rebuilds some game files and can take several minutes. Keep the game open until it finishes. Later launches reuse the updated files.
 
-## What's new in v0.30-beta
+## What's new in v0.31-beta
 
-- **Vita trophies in testing.** I mapped 60 achievements from the PC build used for this port and added a platinum trophy. The trophy feature needs NoTrpDrm. Please let me know whether the set registers on your Vita and whether you see a notification after your first inspection.
-- **Artbook.** Open the manual in LiveArea to browse all 26 pages. You can zoom in to read the captions. Watch out for spoilers!
-- **Windows and TV.** The blinds become slightly transparent when open. Window captions are larger, night scenes are brighter, and I adjusted the TV picture to cover the whole screen inside the bezel.
-- **Controls.** I adjusted the focus and navigation in Settings, standardized the action icons and added a prompt to press X to skip. With the rear touchpad enabled, move the cursor over the cat to hear it meow. Lift your finger to interact.
-- **Other fixes.** I adjusted the Prophetic Man's portrait, added a flash and fade to black when firing, and changed the main menu's Exit action to close the app.
+- **TV and memory.** The game now releases unused portraits and old news images while you sleep. This should help with crashes during long sessions. If you reach day 8, let me know whether you can watch the news to the end and keep playing on your Vita.
+- **Captions.** Window text is 30% smaller, and object comments now use the same size.
+- **Peephole.** The view curves as you approach the door. The visitor and dialogue box follow the lens effect.
+- **Night lighting.** When you wake up at night, the bedroom should already look green as your eyes open.
+- **Controls.** Exit now uses the same icon size as Listen and Respond.
+
+The 26-page artbook is still in the LiveArea manual. The experimental trophy set requires NoTrpDrm.
 
 ## First installation
 
