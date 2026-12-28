@@ -34,6 +34,7 @@ ficha:
   Dados: ux0:data/ptxmas/
 links:
   Baixar VPK: https://github.com/WolffsRoom/PizzaTowerXmasBreakVita/releases/download/v0.18/PizzaTowerXmasPlus-v0.19.vpk
+  Baixar dados: https://github.com/WolffsRoom/PizzaTowerXmasBreakVita/releases/download/v0.18/ptxmas.zip
 fontes:
   GitHub: https://github.com/WolffsRoom/PizzaTowerXmasBreakVita
   Mod original (itch.io): https://angrybirdcooler.itch.io/pizza-tower-peppinos-xmas-break-plus
@@ -48,11 +49,18 @@ downloads:
     tamanho: 1946991
     precisa_dados: true
     instrucoes: https://github.com/WolffsRoom/PizzaTowerXmasBreakVita#installation-guide
+  - tipo: dados
+    nome: "Pizza Tower: Peppino's Xmas Break Plus (Data)"
+    repo: WolffsRoom/PizzaTowerXmasBreakVita
+    tag: v0.18
+    arquivo: ptxmas.zip
+    tamanho: 82843911
+    instrucoes: https://github.com/WolffsRoom/PizzaTowerXmasBreakVita#installation-guide
 ---
 
 E aí, pessoal! Wolff aqui!
 
-**Pizza Tower: Peppino's Xmas Break Plus** acaba de chegar ao **PlayStation Vita**! A primeira versão pública (v0.19) deste port não oficial do mod de AngryBirdCooler já está disponível.
+**Pizza Tower: Peppino's Xmas Break Plus** acaba de chegar ao **PlayStation Vita**! A primeira versão pública (v0.19) deste port não oficial do mod gratuito de AngryBirdCooler já está disponível.
 
 Explore a Xmas Tower com **Peppino, The Noise e Snick** e revisite fases de cinco versões clássicas de Pizza Tower, incluindo SAGE 2019, Noise's Hardoween, Strongcold, Golf e Grinch Race.
 
@@ -60,25 +68,21 @@ Explore a Xmas Tower com **Peppino, The Noise e Snick** e revisite fases de cinc
 
 - Controles nativos do PS Vita com ícones dos botões PlayStation.
 - Runtime Butterscotch personalizado com renderização acelerada via VitaGL.
-- Texturas BC3 e RGBA4444 pré-processadas no PC e empacotadas para reduzir o carregamento e o uso de memória.
+- Texturas BC3 e RGBA4444 pré-processadas e empacotadas para reduzir o carregamento e o uso de memória.
 - Streaming de músicas em OGG via OpenAL, com processamento em um núcleo dedicado.
 - Tela de carregamento natalina, LiveArea personalizada e correções de shaders.
+- Log de depuração desativado por padrão (ativável com **Select** no menu Options).
 
 ## Instalação
 
-**Atenção: a Wolff's Store disponibiliza somente o VPK. Os arquivos de dados não estão incluídos e precisam ser gerados em um PC.**
+Instale o VPK e extraia o ZIP de dados (`ptxmas.zip`) em `ux0:data/`. A pasta final deve ficar em `ux0:data/ptxmas/` (contendo `ptxmas_data.pak` e `ptxmas_tex.pak`). Também é possível baixar ambos diretamente pela **Wolff's Store** no PS Vita.
 
-1. Baixe e instale o VPK pelo VitaShell ou pela Wolff's Store.
-2. No PC, obtenha o mod original gratuito na [página do itch.io](https://angrybirdcooler.itch.io/pizza-tower-peppinos-xmas-break-plus) e o patcher indicado nas [instruções do GitHub](https://github.com/WolffsRoom/PizzaTowerXmasBreakVita#installation-guide).
-3. Extraia os arquivos e arraste a pasta do mod que contém o `data.win` sobre `Patch-XmasBreak-Vita.bat`. É necessário ter Python 3 e FFmpeg disponíveis.
-4. Copie a pasta gerada `output/ux0/data/ptxmas/` para `ux0:data/ptxmas/` no PS Vita, incluindo `ptxmas_data.pak` e `ptxmas_tex.pak`.
-5. Abra o jogo pela LiveArea.
+Se preferir gerar os dados manualmente no PC a partir da [página oficial do mod no itch.io](https://angrybirdcooler.itch.io/pizza-tower-peppinos-xmas-break-plus), o patcher arrastar-e-soltar (`PizzaTowerXmasPlus-Patcher.zip`) também está disponível nas [instruções do GitHub](https://github.com/WolffsRoom/PizzaTowerXmasBreakVita#installation-guide).
 
 ## Requisitos
 
-- PS Vita desbloqueado (HENkaku/Ensō), conforme os requisitos do projeto.
+- PS Vita desbloqueado (HENkaku/Ensō).
 - Plugins kubridge e FdFix (ou equivalente compatível) e libshacccg.suprx.
-- Mod original gratuito para PC e dados preparados pelo patcher.
 
 ## Créditos
 
