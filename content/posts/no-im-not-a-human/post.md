@@ -5,7 +5,7 @@ grupo: Em andamento
 data: 2026-12-14 00:09
 tag: Port · Unity · PS Vita
 status: Beta fechada
-resumo: A v0.29-beta traz ajuste de sensibilidade da câmera, seleção visível nos menus e legendas maiores. Com os dados da v0.20, basta atualizar o VPK.
+resumo: A v0.30-beta traz troféus experimentais e um artbook de 26 páginas. Quem já tem os dados da v0.20 só precisa atualizar o VPK.
 chamada: Quem bate à sua porta durante a noite? No, I’m not a Human está em desenvolvimento
   para PS Vita.
 notificacao_titleid: NHVT00001
@@ -23,33 +23,33 @@ destaque_home: false
 ficha:
   Plataforma: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Versão: v0.29-beta
+  Versão: v0.30-beta
   Title ID: NHVT00001
   Desenvolvimento: Wolff's Room
   Status: Beta fechada · Key e Wi-Fi obrigatórios
 links:
-  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.29-beta/NoNotHuman-Vita-Beta.vpk
+  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.30-beta/NoNotHuman-Vita-Beta.vpk
   Baixar dados: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   GitHub do projeto: https://github.com/WolffsRoom/NotHumanVita
   Jogo original (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-E aí, pessoal! Wolff aqui! A **v0.29-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
+E aí, pessoal! Wolff aqui! A **v0.30-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
 
 **Beta fechada.** Qualquer pessoa pode baixar os arquivos. Para jogar, é preciso ser um testador autorizado, ter uma Key válida da Wolff's Store e estar conectado ao Wi-Fi.
 
-## Atualização da v0.20 até v0.28
+## Atualização da v0.20 até v0.29
 
 **Escolha apenas Baixar VPK.** Mantenha a pasta `ux0:data/NotHuman` e seus saves. O pacote de dados de 558 MB continua o mesmo. Recomendo **1,5 GiB livres** para a instalação e os arquivos temporários. Na primeira abertura, o jogo reconstrói alguns arquivos. Isso pode levar alguns minutos. Mantenha o jogo aberto até terminar. Nas próximas vezes, ele reutiliza os arquivos atualizados.
 
-## Novidades da v0.29-beta
+## Novidades da v0.30-beta
 
-- **Controles.** Ajuste a sensibilidade do analógico direito em **Configurações → Controles → Câmera (analógico)**. Uma moldura verde acompanha a opção selecionada, inclusive nas listas.
-- **Touchpad traseiro.** Agora dá para passar o cursor pelo gato sem fazê-lo miar. Solte o dedo sobre ele para interagir.
-- **Janelas e avisos.** As persianas abertas ficaram mais finas. A caixa e o texto dos diálogos nas janelas cresceram 25%. Os avisos e as instruções de interação ficaram 50% maiores.
-- **Visitantes.** Os personagens que saem de casa à noite receberam o tom verde da cena. Também ajustei o enquadramento de alguns retratos largos. Se alguém ainda aparecer baixo demais, especialmente o Prophetic Man, me mande uma captura.
-- **Desempenho.** Ao iniciar, o jogo solicita 444 MHz de CPU e 222 MHz de GPU e mantém frequências superiores. Passei a preparar parte dos dados de colisão na compilação. Se sentir uma travada perto do alçapão do porão, me conte se aconteceu só na primeira passagem ou em todas.
+- **Troféus do Vita em teste.** Mapeei 60 conquistas da versão de PC usada neste port e acrescentei uma platina. Os troféus dependem do NoTrpDrm. Me contem se o conjunto aparece no Vita e se a primeira inspeção gera uma notificação.
+- **Artbook.** Abra o manual na LiveArea para folhear as 26 páginas. Dá para usar o zoom para ler os textos. Cuidado com os spoilers!
+- **Janelas e TV.** As persianas ficam levemente transparentes quando abertas. Aumentei as legendas nas janelas, deixei as noites mais claras e ajustei a imagem da TV para preencher a tela dentro da moldura.
+- **Controles.** Ajustei a seleção e a navegação nas configurações, padronizei os ícones de ação e incluí o aviso para pular vídeos com X. Com o touchpad traseiro ligado, passe o cursor sobre o gato para ouvir o miado. Solte o dedo para interagir.
+- **Outros ajustes.** Corrigi o enquadramento do Prophetic Man, adicionei o clarão e a transição para preto ao atirar e ajustei a opção Sair no menu inicial para fechar o aplicativo.
 
 ## Primeira instalação
 
