@@ -146,7 +146,19 @@ def parse_downloads(raw):
                 raise PostError(f'downloads, item {i}: titleid "{t}" inválido (9 letras/números, ex.: PCSE00584 ou FILEMNGR1)')
         if tipo in ('traducao', 'app_arquivos') and not tids:
             raise PostError(f'downloads, item {i}: tradução precisa de "titleid:" (pasta do rePatch)')
+        data_root = str(d.get('pasta_dados') or '').strip()
+        data_hash = str(d.get('sha256') or '').strip().lower()
+        if (data_root or data_hash) and tipo != 'dados':
+            raise PostError(f'downloads, item {i}: pasta_dados/sha256 require tipo: dados')
+        if data_root and (not re.fullmatch(r'[A-Za-z0-9_-][A-Za-z0-9_. -]{0,94}', data_root)
+                          or data_root.endswith(('.', ' '))
+                          or data_root.lower() in {'filemanager', 'liveareaplus', 'liveareaplusservice',
+                              'wolffsstore', 'wolffsstorebgtest', 'wolffsstoreservice', 'vitassh', 'tai', 'pkg'}):
+            raise PostError(f'downloads, item {i}: pasta_dados must be a single safe directory name')
+        if data_hash and not re.fullmatch(r'[0-9a-f]{64}', data_hash):
+            raise PostError(f'downloads, item {i}: sha256 must contain 64 hexadecimal characters')
         out.append({
+            'pasta_dados': data_root, 'sha256': data_hash,
             'tipo': tipo, 'nome': d.get('nome'), 'url': d.get('url'), 'repo': d.get('repo'),
             'arquivo': d.get('arquivo'), 'tag': d.get('tag'), 'versao': d.get('versao'),
             'tamanho': d.get('tamanho'), 'titleids': [str(t) for t in tids],

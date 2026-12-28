@@ -122,6 +122,10 @@ def resolve_download(d, post_links):
         out['versao'] = latin(d.get('versao') or _version_from_tag(rel.get('tag_name') or ''))
         out['tamanho'] = int(asset.get('size') or 0)
         out['arquivo'] = asset['name']
+    if tipo == 'dados':
+        for key in ('pasta_dados', 'sha256'):
+            if d.get(key):
+                out[key] = d[key]
     if not out['nome']:
         out['nome'] = out['arquivo']
     gh = next((u for _, u in post_links if 'github.com' in u), '')

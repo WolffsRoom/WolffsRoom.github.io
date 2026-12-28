@@ -34,7 +34,7 @@ Explore the Xmas Tower with **Peppino, The Noise and Snick**, and revisit levels
 
 ## Installation
 
-Install the VPK and extract the data ZIP (`ptxmas.zip`) into `ux0:data/`. The final folder must be `ux0:data/ptxmas/` (containing `ptxmas_data.pak` and `ptxmas_tex.pak`). You can also download both directly from **Wolff's Store** on your PS Vita.
+Install the VPK and download the data directly through **Wolff's Store** on your PS Vita. The data install destination is `ux0:data/ptxmas/`. If downloading manually from the website, extract `ptxmas.zip` into `ux0:data/` (the ZIP already includes the `ptxmas` folder). Both files must be directly inside `ux0:data/ptxmas/`: `ptxmas_data.pak` and `ptxmas_tex.pak`. Do not create a second nested `ptxmas` folder.
 
 If you prefer to build the data yourself on PC from the [official itch.io mod page](https://angrybirdcooler.itch.io/pizza-tower-peppinos-xmas-break-plus), the drag-and-drop patcher (`PizzaTowerXmasPlus-Patcher.zip`) is also available in the [GitHub installation guide](https://github.com/WolffsRoom/PizzaTowerXmasBreakVita#installation-guide).
 

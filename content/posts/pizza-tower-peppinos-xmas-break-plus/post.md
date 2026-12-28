@@ -54,7 +54,10 @@ downloads:
     repo: WolffsRoom/PizzaTowerXmasBreakVita
     tag: v0.18
     arquivo: ptxmas.zip
+    versao: "0.19"
     tamanho: 82843911
+    pasta_dados: ptxmas
+    sha256: "5747eb5bf674e951cb125e10bf8c42facab6ae77204c44e8280a2036e765bbf3"
     instrucoes: https://github.com/WolffsRoom/PizzaTowerXmasBreakVita#installation-guide
 ---
 
@@ -75,7 +78,7 @@ Explore a Xmas Tower com **Peppino, The Noise e Snick** e revisite fases de cinc
 
 ## Instalação
 
-Instale o VPK e extraia o ZIP de dados (`ptxmas.zip`) em `ux0:data/`. A pasta final deve ficar em `ux0:data/ptxmas/` (contendo `ptxmas_data.pak` e `ptxmas_tex.pak`). Também é possível baixar ambos diretamente pela **Wolff's Store** no PS Vita.
+Instale o VPK e baixe os dados diretamente pela **Wolff's Store** no PS Vita. A instalação dos dados destina-se a `ux0:data/ptxmas/`. Se baixar manualmente pelo site, extraia `ptxmas.zip` em `ux0:data/` (o ZIP já inclui a pasta `ptxmas`). Os dois arquivos devem ficar diretamente em `ux0:data/ptxmas/`: `ptxmas_data.pak` e `ptxmas_tex.pak`. Não crie uma segunda pasta `ptxmas` dentro dela.
 
 Se preferir gerar os dados manualmente no PC a partir da [página oficial do mod no itch.io](https://angrybirdcooler.itch.io/pizza-tower-peppinos-xmas-break-plus), o patcher arrastar-e-soltar (`PizzaTowerXmasPlus-Patcher.zip`) também está disponível nas [instruções do GitHub](https://github.com/WolffsRoom/PizzaTowerXmasBreakVita#installation-guide).
 

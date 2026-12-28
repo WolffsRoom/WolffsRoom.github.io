@@ -152,6 +152,8 @@ Links de arquivo do Google Drive (`drive.google.com/file/d/...`) viram download 
 
 Campos: `repo:` + `arquivo:` (e `tag:` para uma release específica) **ou** `url:` (+ `versao:`);
 `nome:` muda o texto do botão; `instrucoes:` troca o link de instruções (padrão: link do GitHub do post).
+Para downloads do tipo `dados`, os campos opcionais `pasta_dados: ptxmas` e `sha256:` definem o nome da pasta em `ux0:data/` e o SHA-256 do ZIP para o instalador em segundo plano. O ZIP deve conter a mesma pasta na raiz (ex.: `ptxmas/arquivo.pak`).
+
 O site é gerado de novo a cada 6 horas e a cada release deste repo, então releases novas dos projetos
 aparecem no app sozinhas.
 
