@@ -2,37 +2,40 @@
 titulo: No, I'm not a Human (closed beta)
 tag: Port · Unity · PS Vita
 status: Closed beta
-resumo: v0.32-beta updates the trophy cover, icons and descriptions for all 60 achievements. If you have the v0.20 data, update only the VPK.
+resumo: v0.33-beta brings larger dialogue choices, steadier visitor portraits and sharper hand animations. If you have v0.20 data, update only the VPK.
 chamada: Who is knocking at your door at night? No, I’m not a Human is in development
   for PS Vita.
 ficha:
   Platform: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Version: v0.32-beta
+  Version: v0.33-beta
   Title ID: NHVT00001
   Development: Wolff's Room
   Status: Closed beta · Key and Wi-Fi required
 links:
-  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.32-beta/NoNotHuman-Vita-Beta.vpk
+  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.33-beta/NoNotHuman-Vita-Beta.vpk
   Download data: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   Project GitHub: https://github.com/WolffsRoom/NotHumanVita
   Original game (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-Hey everyone, Wolff here! **No, I'm not a Human v0.32-beta** is ready for testing on PS Vita.
+Hey everyone, Wolff here! **No, I'm not a Human v0.33-beta** is ready for testing on PS Vita.
 
 **Closed beta.** Anyone can download the files. Only authorized testers with a valid Wolff's Store Key and Wi-Fi can play.
 
-## Updating from v0.20 through v0.31
+## Updating from v0.20 through v0.32
 
 **Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. You can skip the unchanged 558 MB data archive. I recommend **1.5 GiB free** for installation and temporary files. The first launch rebuilds some game files and can take several minutes. Keep the game open until it finishes. Later launches reuse the updated files.
 
-## What's new in v0.32-beta
+## What's new in v0.33-beta
 
-The trophy list now has a new cover and a distinct icon for each of the **60 achievements**. I also updated the English and Portuguese names and descriptions. Hidden trophies follow the full game's list.
+- **Dialogue choices.** Larger buttons give longer replies more room to wrap. The text adjusts to fit when several choices appear at once.
+- **Visitors at the door.** Portraits keep their scale as expressions change. The lens effect fades near the bottom so it no longer cuts through the visitor's body.
+- **Door knocks.** Each new visitor now knocks on arrival, even if you answered the previous visitor quickly. Repeat knocks keep their original timing.
+- **Hand animations.** I repacked the frames to keep more detail when you take a picture, wash up, hold the cat or hand over a note. The camera, drinks and shotgun now follow their original frame positions more closely.
 
-The trophy IDs and unlock conditions are unchanged. Earn all 60 to unlock the platinum automatically. If you played an earlier beta, please check whether your unlocked trophies show the new artwork and let me know which ones still show the old icons.
+The updated trophy art and descriptions from v0.32 are included. When testing, please report any cut-off replies or visitors that still seem to float above the bottom of the screen.
 
 The 26-page artbook is still in the LiveArea manual. The experimental trophy set requires NoTrpDrm.
 
