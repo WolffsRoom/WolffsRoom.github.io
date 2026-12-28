@@ -2,38 +2,39 @@
 titulo: No, I'm not a Human (closed beta)
 tag: Port · Unity · PS Vita
 status: Closed beta
-resumo: v0.28-beta changes how the Vita loads the house and dialogue. Already have the v0.20 data? Update only the VPK.
+resumo: v0.29-beta adds camera sensitivity, clearer menus and larger captions. Already have the v0.20 data? Update only the VPK.
 chamada: Who is knocking at your door at night? No, I’m not a Human is in development
   for PS Vita.
 ficha:
   Platform: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Version: v0.28-beta
+  Version: v0.29-beta
   Title ID: NHVT00001
   Development: Wolff's Room
   Status: Closed beta · Key and Wi-Fi required
 links:
-  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.28-beta/NoNotHuman-Vita-Beta.vpk
+  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.29-beta/NoNotHuman-Vita-Beta.vpk
   Download data: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   Project GitHub: https://github.com/WolffsRoom/NotHumanVita
   Original game (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-Hey everyone, Wolff here! **No, I'm not a Human v0.28-beta** is ready for testing on PS Vita.
+Hey everyone, Wolff here! **No, I'm not a Human v0.29-beta** is ready for testing on PS Vita.
 
 **Closed beta.** Anyone can download the files. Only authorized testers with a valid Wolff's Store Key and Wi-Fi can play.
 
-## Updating from v0.20 through v0.27
+## Updating from v0.20 through v0.28
 
 **Choose Download VPK only.** Keep `ux0:data/NotHuman` and your saves. You can skip the unchanged 558 MB data archive. I recommend **1.5 GiB free** for installation and temporary files. The first launch rebuilds some game files and can take several minutes. Keep the game open until it finishes. Later launches reuse the updated files.
 
-## What's new in v0.28-beta
+## What's new in v0.29-beta
 
-- **House and daylight.** I now prepare the window light rays and the list of objects in each room when I build the game. That gives the Vita less work when the house loads.
-- **Dialogue.** The game now looks up lines in a prebuilt index and loads individual entries as needed. This covers 18 languages.
-- **Animation.** This beta tests GPU skinning. Please let me know if a character moves or bends in an unexpected way.
-- **Performance logs.** New measurements help me investigate stutters during dialogue and object interactions.
+- **Controls.** Adjust the right stick under **Settings → Controls → Camera (right stick)**. A green frame follows the selected option, even in drop-down lists.
+- **Rear touchpad.** You can move the cursor over the cat without making it meow. Lift your finger over the cat to interact.
+- **Windows and prompts.** Open blinds are thinner. Window captions and their boxes are 25% larger. Notifications and interaction prompts are 50% larger.
+- **Visitors.** Characters leaving at night now use the green night palette. I also adjusted the framing of several wide portraits. If a visitor still appears too low, especially the Prophetic Man, please send a screenshot.
+- **Performance.** The game requests 444 MHz for the CPU and 222 MHz for the GPU at startup and keeps higher settings. Some collision data is now prepared during the build. If you notice a stutter near the basement hatch, let me know whether it happens on the first trip or every time.
 
 ## First installation
 
