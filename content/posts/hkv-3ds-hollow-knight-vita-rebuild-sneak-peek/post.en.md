@@ -1,29 +1,26 @@
 ---
-titulo: "[SNEAK PEEK] HKV-3DS — Rebuilding the Hollow Knight 3DS Port for PS Vita"
+titulo: "[CANCELED] HKV-3DS - Rebuilding the Hollow Knight 3DS Port for PS Vita"
 tag: "News · HKV-3DS · PS Vita"
-status: "Work in progress — already playable"
-resumo: "Rebuilding the Hollow Knight Nintendo 3DS port for PS Vita with adapted controls, a single-screen UI, and a 60 FPS performance target."
-chamada: "HKV-3DS is already playable on PS Vita! A first look at this Hollow Knight 3DS port rebuild, focused on performance."
+status: "Canceled"
+resumo: "HKV-3DS has been canceled due to limitations in the 3DS codebase and the availability of more promising approaches for Hollow Knight on PS Vita."
+chamada: "HKV-3DS has been canceled. Learn why and explore alternative approaches toward a definitive Hollow Knight experience on PS Vita."
 ficha:
   Project: HKV-3DS for PS Vita
   Platform: PlayStation Vita
   Based on: Hollow Knight Nintendo 3DS port
-  Status: Playable — work in progress
-  Target: 60 FPS
+  Status: Canceled
 fontes:
   Original project (silviognotti): https://github.com/silviognotti/HK3DS
 ---
 
-Hey everyone! Following up on the latest news, I've started **rebuilding the Hollow Knight Nintendo 3DS port**, originally developed by **silviognotti**, to create a version adapted for **PlayStation Vita**.
+After further evaluation, I have decided to **cancel the HKV-3DS project**, which aimed to rebuild the Hollow Knight Nintendo 3DS port, originally developed by silviognotti, for PlayStation Vita.
 
-The goal is to make it run on Vita **without relying on the 3DS's second screen**, which an emulator would otherwise have to handle. I'm also optimizing the controls and reimplementing elements from the PC/Steam version, such as **higher-quality textures** and a **single-screen interface**.
+## Reasons for cancellation
 
-The project is still a work in progress, but **it's already playable on a real PS Vita**!
+- The Nintendo 3DS port is incomplete, with significant portions of the original game missing and several graphical issues, including missing textures and visually broken environments.
+- Future development and support for the 3DS version are unlikely.
+- Considering the available alternatives, the most promising approaches toward a definitive Hollow Knight experience on PS Vita are continuing with the native backport while optimizing the most demanding scripts, using a custom engine such as Radical, or developing a dedicated engine written entirely in C specifically for Hollow Knight.
 
-Because of the extensive optimizations silviognotti made to get the game running on 3DS, this version currently has **more missing textures and visually broken environments** than **PatnosD's port**. I'll keep working on those issues and share more progress — or perhaps even a **beta build for testing and first impressions**.
+This cancellation applies **exclusively to the approach based on the Nintendo 3DS port**.
 
-**The main goal isn't to create a 1:1 version of Hollow Knight.** Instead, I want a version optimized for the console, **targeting 60 FPS**.
-
-Anyway, I'll share more as soon as I have something new to show.
-
-Cheers, everyone!
+Thank you for your interest and support!
