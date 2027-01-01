@@ -5,7 +5,7 @@ grupo: Em andamento
 data: 2026-12-14 00:09
 tag: Port · Unity · PS Vita
 status: Beta fechada
-resumo: A v0.33-beta traz respostas maiores nos diálogos e ajustes nos visitantes e nas animações das mãos. Quem já tem os dados da v0.20 só precisa atualizar o VPK.
+resumo: A v0.35-beta ajusta o enquadramento dos visitantes na porta e melhora a nitidez dos retratos. Quem já tem os dados da v0.20 só precisa atualizar o VPK.
 chamada: Quem bate à sua porta durante a noite? No, I’m not a Human está em desenvolvimento
   para PS Vita.
 notificacao_titleid: NHVT00001
@@ -23,35 +23,33 @@ destaque_home: false
 ficha:
   Plataforma: PlayStation Vita
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
-  Versão: v0.33-beta
+  Versão: v0.35-beta
   Title ID: NHVT00001
   Desenvolvimento: Wolff's Room
   Status: Beta fechada · Key e Wi-Fi obrigatórios
 links:
-  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.33-beta/NoNotHuman-Vita-Beta.vpk
+  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.35-beta/NoNotHuman-Vita-Beta.vpk
   Baixar dados: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   GitHub do projeto: https://github.com/WolffsRoom/NotHumanVita
   Jogo original (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
 ---
 
-E aí, pessoal! Wolff aqui! A **v0.33-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
+E aí, pessoal! Wolff aqui! A **v0.35-beta de No, I'm not a Human** já está disponível para testes no PS Vita.
 
 **Beta fechada.** Qualquer pessoa pode baixar os arquivos. Para jogar, é preciso ser um testador autorizado, ter uma Key válida da Wolff's Store e estar conectado ao Wi-Fi.
 
-## Atualização da v0.20 até v0.32
+## Atualização da v0.20 até a v0.34
 
 **Escolha apenas Baixar VPK.** Mantenha a pasta `ux0:data/NotHuman` e seus saves. O pacote de dados de 558 MB continua o mesmo. Recomendo **1,5 GiB livres** para a instalação e os arquivos temporários. Na primeira abertura, o jogo reconstrói alguns arquivos. Isso pode levar alguns minutos. Mantenha o jogo aberto até terminar. Nas próximas vezes, ele reutiliza os arquivos atualizados.
 
-## Novidades da v0.33-beta
+## Novidades da v0.35-beta
 
-- **Respostas nos diálogos.** Aumentei os botões e o espaço para a quebra de linha. O texto se ajusta quando há várias respostas na tela.
-- **Visitantes na porta.** Cada personagem mantém a escala ao mudar de expressão. Suavizei a distorção perto da borda inferior para evitar o corte na base do corpo.
-- **Batidas na porta.** Cada visitante bate ao chegar, mesmo se você tiver atendido o anterior rapidamente. As repetições mantêm os intervalos originais.
-- **Memória em partidas longas.** As animações das mãos agora carregam quando você usa um objeto. A mudança libera memória para os diálogos na porta. Se chegar à noite 17, conte se conseguiu conversar com o Profeta.
-- **Animações das mãos.** Reorganizei os quadros para preservar mais detalhes ao tirar foto, se limpar, segurar o gato e entregar o bilhete. Ajustei também o tamanho e a posição das bebidas e da arma.
+- **Visitantes na porta.** Ajustei o enquadramento para aproximar a altura e a posição dos personagens da versão de PC. A filha do vizinho e Anxiety devem aparecer mais acima no olho mágico. Cada animação mantém a mesma escala nas mudanças de expressão.
+- **Retratos mais nítidos.** Aumentei a resolução de 26 conjuntos de imagens. As texturas do vizinho, da filha dele e de Anxiety agora têm o dobro da resolução em cada direção.
+- **Cores à noite.** Ajustei o tom azul-esverdeado das áreas iluminadas do rosto e da roupa nas conversas à porta.
 
-Esta versão inclui os ícones e as descrições dos troféus da v0.32. Se alguma resposta aparecer cortada ou um visitante ainda parecer flutuar, me diga em qual conversa isso aconteceu.
+Se alguém ainda aparecer muito baixo ou grande demais, mande um print e diga em qual noite aconteceu.
 
 O artbook de 26 páginas continua no manual da LiveArea. Os troféus experimentais dependem do NoTrpDrm.
 
