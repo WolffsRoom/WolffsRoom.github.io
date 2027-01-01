@@ -1,5 +1,5 @@
 ---
-titulo: POLL ENDED! - SilksongVita wins!
+titulo: POLL ENDED! SilksongVita wins!
 status: Official poll results
 resumo: Silksong won with 26 of 39 votes (66.67%).
 chamada: The community has spoken!
@@ -14,7 +14,7 @@ fontes:
 
 **SECOND POLL ENDED!!!**
 
-**SilksongVita** - Hollow Knight: Silksong port for PS Vita.
+**SilksongVita**: Hollow Knight: Silksong port for PS Vita.
 
 **About:** Unofficial port of Hollow Knight: Silksong to PS Vita, made by Wolff’s Room.
 

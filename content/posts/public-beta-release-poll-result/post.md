@@ -6,7 +6,7 @@ data: 2027-01-01 12:48
 destaque_ate: 2027-01-02 12:48
 tag: Poll Result - Wolff's Room - PS Vita
 capa: capa.png
-titulo: VOTAÇÃO ENCERRADA! - SilksongVita venceu!
+titulo: VOTAÇÃO ENCERRADA! SilksongVita venceu!
 status: Resultado oficial da enquete
 resumo: Silksong venceu com 26 dos 39 votos (66,67%).
 chamada: A comunidade decidiu!
@@ -21,7 +21,7 @@ fontes:
 
 **SEGUNDA ENQUETE ENCERRADA!!!**
 
-**SilksongVita** - Port de Hollow Knight: Silksong para PS Vita.
+**SilksongVita**: Port de Hollow Knight: Silksong para PS Vita.
 
 **Sobre:** Port não oficial de Hollow Knight: Silksong para PS Vita, desenvolvido pela Wolff’s Room.
 
