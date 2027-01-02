@@ -3,7 +3,6 @@ categoria: journal
 subcategoria: news
 grupo: Em andamento
 data: 2027-01-01 12:48
-destaque_ate: 2027-01-02 12:48
 tag: Poll Result - Wolff's Room - PS Vita
 capa: capa.png
 titulo: VOTAÇÃO ENCERRADA! SilksongVita venceu!
